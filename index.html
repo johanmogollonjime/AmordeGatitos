@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para Ti</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+/* QUITAR ESTILO DE ENLACES */
+
+a{
+text-decoration:none;
+color:white;
+}
+
+/* VIDEO DE FONDO */
+
+#bg-video{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+object-fit:cover;
+z-index:-1;
+}
+
+/* SECCIONES */
+
+.seccion{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+}
+
+/* TITULO */
+
+.seccion h1{
+font-size:80px;
+font-weight:bold;
+}
+
+.seccion h2{
+margin-top:10px;
+font-weight:normal;
+font-size:28px;
+}
+
+/* FLECHA */
+
+.flecha{
+margin-top:40px;
+font-size:90px;
+cursor:pointer;
+animation:bajar 1.5s infinite;
+}
+
+/* ANIMACION FLECHA */
+
+@keyframes bajar{
+0%{transform:translateY(0);}
+50%{transform:translateY(18px);}
+100%{transform:translateY(0);}
+}
+
+/* TARJETA */
+
+.card{
+background:rgba(255,0,0,0.35);
+backdrop-filter:blur(15px);
+padding:45px;
+border-radius:20px;
+text-align:center;
+color:white;
+width:420px;
+box-shadow:0 10px 50px rgba(255,0,0,0.7);
+border:1px solid rgba(255,255,255,0.2);
+}
+
+.card h2{
+margin-bottom:30px;
+line-height:1.4;
+font-size:28px;
+}
+
+/* BOTON */
+
+.btn{
+background:#ff3b6a;
+border:none;
+padding:14px 30px;
+border-radius:30px;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.08);
+background:#ff1f55;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- VIDEO FONDO -->
+
+<video autoplay muted loop id="bg-video">
+<source src="corazones.mp4" type="video/mp4">
+</video>
+
+<!-- PANTALLA 1 -->
+
+<section class="seccion">
+
+<h1>Para Ti</h1>
+<h2>Te Amo!</h2>
+
+<a href="#carta">
+<div class="flecha">👇</div>
+</a>
+
+</section>
+
+<!-- PANTALLA 2 -->
+
+<section class="seccion" id="carta">
+
+<div class="card">
+
+<h2>
+Te Amo Gatito Bonito 🤎
+</h2>
+
+<a href="pdf/carta.pdf" download="Carta_Dia_del_hombre.pdf">
+<button class="btn">
+Descargar carta 💌
+</button>
+</a>
+
+</div>
+
+</section>
+
+</body>
+</html>
